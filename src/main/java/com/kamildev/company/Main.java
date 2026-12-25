@@ -6,6 +6,7 @@ import com.kamildev.company.model.employee.Employee;
 import com.kamildev.company.model.employee.EmployeeLevel;
 import com.kamildev.company.model.employee.Manager;
 import com.kamildev.company.model.employee.Tester;
+import com.kamildev.company.service.EmployeeService;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -68,5 +69,26 @@ public class Main {
             }
             System.out.println();
         }
+
+        EmployeeService employeeService = new EmployeeService(company);
+
+        employeeService.hireEmployee(dev);
+        employeeService.hireEmployee(tester);
+
+        employeeService.hireEmployee(dev);
+
+
+//        Employee found = employeeService.findEmployeeById("e1");
+//        System.out.println("Found: " + found.getFullName());
+//
+//        employeeService.changeSalary("e1", 17_000);
+//        System.out.println("New salary: " + found.getSalary());
+//
+//        employeeService.fireEmployee("e1");
+//        System.out.println("Status: " + found.getStatus());
+//
+//
+//        employeeService.fireEmployee("e1");
+
     }
 }

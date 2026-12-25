@@ -64,4 +64,8 @@ public abstract class Employee {
     public Set<String> getSkills() {
         return skills;
     }
+
+    public void setStatus(EmployeeStatus status) {
+        this.status = status;
+    }
 }
